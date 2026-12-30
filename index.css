@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+nav h2 {
+    color: white;
+    font-size: 30px;
+}
+nav span {
+    color: orange;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav ul li a:hover {
+    color: orange;
+}
+.banner {
+    height: 550px;
+    background-image: url("https://i.pinimg.com/1200x/1b/7c/6a/1b7c6a5ec8d20c1143d1aaeb84b61149.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+.banner-text {
+    color: white;
+}
+.banner-text h1 {
+    font-size: 55px;
+}
+.banner-text h2 {
+    color: orange;
+    font-size: 45px;
+    margin: 10px 0;
+}
+.banner-text p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+button {
+    background-color: orange;
+    border: none;
+    padding: 13px 25px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.offers {
+    text-align: center;
+    padding: 50px;
+}
+.offers h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+.offers p {
+    font-size: 18px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+.card {
+    width: 30%;
+    background-color: #f2f2f2;
+    padding-bottom: 20px;
+}
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.card h2 {
+    margin: 15px;
+}
+.card p {
+    color: #e87800;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.card button {
+    background-color: black;
+    color: white;
+}
+.card button:hover {
+    background-color: orange;
+    color: black;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+footer h2 {
+    font-size: 28px;
+}
+footer span {
+    color: orange;
+}
+footer p {
+    margin: 10px;
+}
+.footer-links {
+    margin: 20px;
+}
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+.footer-links a:hover {
+    color: orange;
+}
+.copy {
+    color: gray;
+    font-size: 14px;
+}
