@@ -1,0 +1,121 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+nav {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+nav h2 {
+    color: white;
+    font-size: 30px;
+}
+nav span {
+    color: orange;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav ul li a:hover {
+    color: orange;
+}
+.contact {
+    display: flex;
+    justify-content: space-around;
+    padding: 70px 50px;
+    gap: 50px;
+}
+.contact-info {
+    width: 40%;
+}
+.contact-info h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.contact-info h3 {
+    margin-top: 25px;
+    color: orange;
+}
+.contact-info p {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #555;
+}
+.contact-form {
+    width: 45%;
+}
+.contact-form h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+.contact-form textarea {
+    height: 120px;
+}
+.contact-form button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.contact-form button:hover {
+    background-color: orange;
+    color: black;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+footer h2 {
+    font-size: 28px;
+}
+footer span {
+    color: orange;
+}
+footer p {
+    margin: 10px;
+}
+.footer-links {
+    margin: 20px;
+}
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+.footer-links a:hover {
+    color: orange;
+}
+.copy {
+    color: gray;
+    font-size: 14px;
+}
